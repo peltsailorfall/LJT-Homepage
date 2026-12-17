@@ -37,8 +37,6 @@ talkmap_link: false
 comments:
   provider: # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
 
-tomcat: # placeholder
-
 atom_feed:
   hide: false
   path: # blank (default) uses feed.xml
